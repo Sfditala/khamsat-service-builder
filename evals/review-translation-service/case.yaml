@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: review-translation-service
+expected_outcome: |
+  A review that finds the likely rejection causes and gives replacement text: price in the description, external contact (WhatsApp and phone), vague base scope with no word count, unverifiable claims (100%, unlimited revisions, best), a list title over 60 characters and an empty list content, and an add-on mentioned with no add-ons defined.
