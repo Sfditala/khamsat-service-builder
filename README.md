@@ -30,6 +30,21 @@ A Claude skill that writes, reviews and fixes services for [Khamsat](https://kha
 
 وفيها **فاحص آلي** (`scripts/check_service.py`) بيعد الأحرف، وبيلقط الأسعار والأرقام والروابط الممنوعة، وبيكشف التناقضات قبل ما تضغطي «إرسال».
 
+### كيف تثبّتيها؟
+
+**على Claude.ai أو تطبيق Claude (الأسهل):**
+1. حمّلي ملف [`khamsat-service-builder.skill`](https://github.com/Sfditala/khamsat-service-builder/raw/main/khamsat-service-builder.skill) من هون.
+2. افتحي Claude ← **Settings** ← **Capabilities**، وتأكدي إن **Code execution** مفعّل.
+3. بنفس الصفحة، تحت **Skills**، اضغطي **Upload skill** واختاري الملف.
+4. جرّبيها: «بدي أعمل خدمة تصميم شعارات على خمسات».
+
+**على Claude Code:**
+```bash
+git clone https://github.com/Sfditala/khamsat-service-builder ~/.claude/skills/khamsat-service-builder
+```
+
+> أسماء القوائم ممكن تختلف شوي حسب نسخة التطبيق.
+
 ### أسباب الرفض الحقيقية اللي بتحميك منها
 1. «نرجو تحديد حجم العمل الذي ستقدمه ومواصفاته مقابل الخدمة الأساسية»
 2. «نرجو تحديد السعر في الخانة المخصصة فقط»
@@ -48,8 +63,19 @@ A skill for Claude that helps sellers on Khamsat, the largest Arab micro-service
 Each rule is labeled: **✅ tested** (from real rejection emails or form errors), **📋 observed** (market data, Nov 2026), **💡 recommendation**. The bundled checker counts characters against the real limits (900 per description paragraph, 60 per list-item title), and flags prices outside the price field, off-platform contact details, exaggerations, missing scope numbers and add-ons that are mentioned but don't exist.
 
 ### Install
-- **Claude.ai / Claude app:** download `khamsat-service-builder.skill` and open it, or add it from Settings → Capabilities → Skills.
-- **Claude Code:** copy the folder into `~/.claude/skills/` (or your project's `.claude/skills/`).
+
+**Claude.ai / Claude app (easiest):**
+1. Download [`khamsat-service-builder.skill`](https://github.com/Sfditala/khamsat-service-builder/raw/main/khamsat-service-builder.skill).
+2. In Claude, open **Settings → Capabilities** and make sure **Code execution** is on.
+3. Under **Skills**, click **Upload skill** and pick the file.
+4. Try it: "I want to sell logo design on Khamsat".
+
+**Claude Code:**
+```bash
+git clone https://github.com/Sfditala/khamsat-service-builder ~/.claude/skills/khamsat-service-builder
+```
+
+> Menu names can differ slightly between app versions.
 
 ### Structure
 ```
